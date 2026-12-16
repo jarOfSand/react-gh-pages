@@ -24,7 +24,7 @@ function parseMathStep(matchString: string): mathStep {
 }
 
 function getMathSteps(diceString: string): {diceSteps: mathStep[], modSteps: mathStep[]} {
-    const diceMatches = getMatches(diceString, /[+-]?\s?[0-9]?d[0-9]+/g);
+    const diceMatches = getMatches(diceString, /[+-]?\s?[0-9]*d[0-9]+/g);
     const sansDice = removeAllSubstrings(diceString, diceMatches);
     const modMatches = getMatches(sansDice, /[+-]?\s?[0-9]+/g);
 
