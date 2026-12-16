@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/react-gh-pages/static/css/main.1407e507.css",
-    "main.js": "/react-gh-pages/static/js/main.877003f1.js",
+    "main.css": "/react-gh-pages/static/css/main.c0872131.css",
+    "main.js": "/react-gh-pages/static/js/main.bbc42739.js",
     "index.html": "/react-gh-pages/index.html",
-    "main.1407e507.css.map": "/react-gh-pages/static/css/main.1407e507.css.map",
-    "main.877003f1.js.map": "/react-gh-pages/static/js/main.877003f1.js.map"
+    "main.c0872131.css.map": "/react-gh-pages/static/css/main.c0872131.css.map",
+    "main.bbc42739.js.map": "/react-gh-pages/static/js/main.bbc42739.js.map"
   },
   "entrypoints": [
-    "static/css/main.1407e507.css",
-    "static/js/main.877003f1.js"
+    "static/css/main.c0872131.css",
+    "static/js/main.bbc42739.js"
   ]
 }
